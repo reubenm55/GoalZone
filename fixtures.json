@@ -1,27 +1,6 @@
 {
-  "updated": "2026-11-28T14:40:06.947624+00:00",
+  "updated": "2026-11-28T23:02:24.528752+00:00",
   "matches": [
-    {
-      "league": "Premier League",
-      "home": "Leeds United FC",
-      "away": "Coventry City FC",
-      "date": "2026-11-28T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Premier League",
-      "home": "Manchester United FC",
-      "away": "Brentford FC",
-      "date": "2026-11-28T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Premier League",
-      "home": "Ipswich Town FC",
-      "away": "Aston Villa FC",
-      "date": "2026-11-28T17:30:00Z",
-      "status": "TIMED"
-    },
     {
       "league": "Premier League",
       "home": "Everton FC",
@@ -710,13 +689,6 @@
     },
     {
       "league": "Bundesliga",
-      "home": "VfB Stuttgart",
-      "away": "Eintracht Frankfurt",
-      "date": "2026-11-28T17:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
       "home": "SC Freiburg",
       "away": "RB Leipzig",
       "date": "2026-11-29T14:30:00Z",
@@ -923,20 +895,6 @@
       "home": "FC Schalke 04",
       "away": "Borussia M\u00f6nchengladbach",
       "date": "2026-12-20T18:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "Torino FC",
-      "away": "SS Lazio",
-      "date": "2026-11-28T17:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "FC Internazionale Milano",
-      "away": "Genoa CFC",
-      "date": "2026-11-28T19:45:00Z",
       "status": "TIMED"
     },
     {
