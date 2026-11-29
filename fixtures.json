@@ -1,41 +1,6 @@
 {
-  "updated": "2026-11-29T04:17:42.962995+00:00",
+  "updated": "2026-11-29T14:40:29.920895+00:00",
   "matches": [
-    {
-      "league": "Premier League",
-      "home": "Everton FC",
-      "away": "Liverpool FC",
-      "date": "2026-11-29T12:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Premier League",
-      "home": "Fulham FC",
-      "away": "AFC Bournemouth",
-      "date": "2026-11-29T14:05:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Premier League",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Newcastle United FC",
-      "date": "2026-11-29T14:05:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Premier League",
-      "home": "Sunderland AFC",
-      "away": "Tottenham Hotspur FC",
-      "date": "2026-11-29T14:05:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Premier League",
-      "home": "Crystal Palace FC",
-      "away": "Hull City AFC",
-      "date": "2026-11-29T14:05:00Z",
-      "status": "TIMED"
-    },
     {
       "league": "Premier League",
       "home": "Arsenal FC",
@@ -416,13 +381,6 @@
     },
     {
       "league": "La Liga",
-      "home": "Valencia CF",
-      "away": "CA Osasuna",
-      "date": "2026-11-29T13:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "La Liga",
       "home": "RC Deportivo La Coru\u00f1a",
       "away": "FC Barcelona",
       "date": "2026-11-29T15:15:00Z",
@@ -682,13 +640,6 @@
     },
     {
       "league": "Bundesliga",
-      "home": "SC Freiburg",
-      "away": "RB Leipzig",
-      "date": "2026-11-29T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
       "home": "TSG 1899 Hoffenheim",
       "away": "FC Augsburg",
       "date": "2026-11-29T16:30:00Z",
@@ -888,20 +839,6 @@
       "home": "FC Schalke 04",
       "away": "Borussia M\u00f6nchengladbach",
       "date": "2026-12-20T18:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "Udinese Calcio",
-      "away": "ACF Fiorentina",
-      "date": "2026-11-29T11:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "US Sassuolo Calcio",
-      "away": "SSC Napoli",
-      "date": "2026-11-29T14:00:00Z",
       "status": "TIMED"
     },
     {
@@ -1140,13 +1077,6 @@
       "home": "Atalanta BC",
       "away": "SSC Napoli",
       "date": "2026-12-20T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Ligue 1",
-      "home": "AJ Auxerre",
-      "away": "Olympique de Marseille",
-      "date": "2026-11-29T14:00:00Z",
       "status": "TIMED"
     },
     {
