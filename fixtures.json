@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:02:24.528752+00:00",
+  "updated": "2026-11-29T04:17:42.962995+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -394,31 +394,24 @@
       "status": "TIMED"
     },
     {
-      "league": "La Liga",
-      "home": "Real Betis Balompi\u00e9",
-      "away": "Rayo Vallecano de Madrid",
-      "date": "2026-11-28T13:00:00Z",
+      "league": "Premier League",
+      "home": "Hull City AFC",
+      "away": "Leeds United FC",
+      "date": "2026-12-29T19:30:00Z",
       "status": "TIMED"
     },
     {
-      "league": "La Liga",
-      "home": "M\u00e1laga CF",
-      "away": "Athletic Club",
-      "date": "2026-11-28T15:15:00Z",
+      "league": "Premier League",
+      "home": "Tottenham Hotspur FC",
+      "away": "Brighton & Hove Albion FC",
+      "date": "2026-12-29T19:30:00Z",
       "status": "TIMED"
     },
     {
-      "league": "La Liga",
-      "home": "Elche CF",
-      "away": "Club Atl\u00e9tico de Madrid",
-      "date": "2026-11-28T17:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "La Liga",
-      "home": "Real Madrid CF",
-      "away": "Deportivo Alav\u00e9s",
-      "date": "2026-11-28T20:00:00Z",
+      "league": "Premier League",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "date": "2026-12-29T20:15:00Z",
       "status": "TIMED"
     },
     {
@@ -1147,41 +1140,6 @@
       "home": "Atalanta BC",
       "away": "SSC Napoli",
       "date": "2026-12-20T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Ligue 1",
-      "home": "Angers SCO",
-      "away": "Racing Club de Lens",
-      "date": "2026-11-28T16:15:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Ligue 1",
-      "home": "Le Mans FC",
-      "away": "Lille OSC",
-      "date": "2026-11-28T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Ligue 1",
-      "home": "OGC Nice",
-      "away": "ES Troyes AC",
-      "date": "2026-11-28T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Ligue 1",
-      "home": "Le Havre AC",
-      "away": "RC Strasbourg Alsace",
-      "date": "2026-11-28T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Ligue 1",
-      "home": "Paris Saint-Germain FC",
-      "away": "FC Lorient",
-      "date": "2026-11-28T19:45:00Z",
       "status": "TIMED"
     },
     {
