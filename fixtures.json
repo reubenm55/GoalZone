@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-01T08:00:28.040697+00:00",
+  "updated": "2026-12-02T09:38:42.021891+00:00",
   "matches": [
-    {
-      "league": "Premier League",
-      "home": "Coventry City FC",
-      "away": "Ipswich Town FC",
-      "date": "2026-12-01T20:00:00Z",
-      "status": "TIMED"
-    },
     {
       "league": "Premier League",
       "home": "Liverpool FC",
@@ -419,6 +412,13 @@
       "home": "Ipswich Town FC",
       "away": "Chelsea FC",
       "date": "2026-12-30T20:15:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Leeds United FC",
+      "away": "Everton FC",
+      "date": "2027-01-01T20:00:00Z",
       "status": "TIMED"
     },
     {
