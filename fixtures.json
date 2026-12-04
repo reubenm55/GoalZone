@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:21:35.373843+00:00",
+  "updated": "2026-12-04T20:00:25.386407+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -899,13 +899,6 @@
     },
     {
       "league": "Serie A",
-      "home": "Bologna FC 1909",
-      "away": "AS Roma",
-      "date": "2026-12-04T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
       "home": "AC Monza",
       "away": "Como 1907",
       "date": "2026-12-05T14:00:00Z",
@@ -1175,13 +1168,6 @@
       "home": "Bologna FC 1909",
       "away": "Juventus FC",
       "date": "2027-01-03T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Ligue 1",
-      "home": "Toulouse FC",
-      "away": "Paris Saint-Germain FC",
-      "date": "2026-12-04T19:45:00Z",
       "status": "TIMED"
     },
     {
