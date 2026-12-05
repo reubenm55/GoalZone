@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:00:25.386407+00:00",
+  "updated": "2026-12-05T04:57:05.003119+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -423,13 +423,6 @@
     },
     {
       "league": "La Liga",
-      "home": "Deportivo Alav\u00e9s",
-      "away": "RCD Espanyol de Barcelona",
-      "date": "2026-12-04T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "La Liga",
       "home": "Real Racing Club de Santander",
       "away": "RC Deportivo La Coru\u00f1a",
       "date": "2026-12-05T13:00:00Z",
@@ -598,13 +591,6 @@
     },
     {
       "league": "La Liga",
-      "home": "Getafe CF",
-      "away": "Levante UD",
-      "date": "2026-12-20T00:00:00Z",
-      "status": "SCHEDULED"
-    },
-    {
-      "league": "La Liga",
       "home": "Rayo Vallecano de Madrid",
       "away": "M\u00e1laga CF",
       "date": "2026-12-20T13:00:00Z",
@@ -615,6 +601,13 @@
       "home": "RC Celta de Vigo",
       "away": "Club Atl\u00e9tico de Madrid",
       "date": "2026-12-20T15:15:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "La Liga",
+      "home": "Getafe CF",
+      "away": "Levante UD",
+      "date": "2026-12-20T17:30:00Z",
       "status": "TIMED"
     },
     {
@@ -707,13 +700,6 @@
       "away": "Club Atl\u00e9tico de Madrid",
       "date": "2027-01-03T00:00:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "league": "Bundesliga",
-      "home": "FC Bayern M\u00fcnchen",
-      "away": "SC Paderborn 07",
-      "date": "2026-12-04T19:30:00Z",
-      "status": "TIMED"
     },
     {
       "league": "Bundesliga",
