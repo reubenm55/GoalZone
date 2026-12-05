@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-05T04:57:05.003119+00:00",
+  "updated": "2026-12-05T14:49:27.744099+00:00",
   "matches": [
-    {
-      "league": "Premier League",
-      "home": "Chelsea FC",
-      "away": "Liverpool FC",
-      "date": "2026-12-05T12:30:00Z",
-      "status": "TIMED"
-    },
     {
       "league": "Premier League",
       "home": "Manchester United FC",
@@ -423,13 +416,6 @@
     },
     {
       "league": "La Liga",
-      "home": "Real Racing Club de Santander",
-      "away": "RC Deportivo La Coru\u00f1a",
-      "date": "2026-12-05T13:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "La Liga",
       "home": "Rayo Vallecano de Madrid",
       "away": "Levante UD",
       "date": "2026-12-05T15:15:00Z",
@@ -703,41 +689,6 @@
     },
     {
       "league": "Bundesliga",
-      "home": "1. FC Union Berlin",
-      "away": "Hamburger SV",
-      "date": "2026-12-05T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Bayer 04 Leverkusen",
-      "away": "Borussia M\u00f6nchengladbach",
-      "date": "2026-12-05T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "1. FSV Mainz 05",
-      "date": "2026-12-05T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
-      "home": "SC Freiburg",
-      "away": "TSG 1899 Hoffenheim",
-      "date": "2026-12-05T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
-      "home": "FC Augsburg",
-      "away": "1. FC K\u00f6ln",
-      "date": "2026-12-05T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
       "home": "Eintracht Frankfurt",
       "away": "SV Werder Bremen",
       "date": "2026-12-05T17:30:00Z",
@@ -881,13 +832,6 @@
       "home": "FC Schalke 04",
       "away": "Borussia M\u00f6nchengladbach",
       "date": "2026-12-20T18:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "AC Monza",
-      "away": "Como 1907",
-      "date": "2026-12-05T14:00:00Z",
       "status": "TIMED"
     },
     {
