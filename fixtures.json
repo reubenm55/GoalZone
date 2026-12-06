@@ -1,20 +1,6 @@
 {
-  "updated": "2026-12-06T04:36:36.147988+00:00",
+  "updated": "2026-12-06T14:48:28.241299+00:00",
   "matches": [
-    {
-      "league": "Premier League",
-      "home": "Newcastle United FC",
-      "away": "Sunderland AFC",
-      "date": "2026-12-06T14:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Premier League",
-      "home": "Everton FC",
-      "away": "Fulham FC",
-      "date": "2026-12-06T14:00:00Z",
-      "status": "TIMED"
-    },
     {
       "league": "Premier League",
       "home": "Tottenham Hotspur FC",
@@ -409,13 +395,6 @@
     },
     {
       "league": "La Liga",
-      "home": "CA Osasuna",
-      "away": "Elche CF",
-      "date": "2026-12-06T13:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "La Liga",
       "home": "Athletic Club",
       "away": "Real Madrid CF",
       "date": "2026-12-06T15:15:00Z",
@@ -801,20 +780,6 @@
     },
     {
       "league": "Serie A",
-      "home": "Genoa CFC",
-      "away": "Torino FC",
-      "date": "2026-12-06T11:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "SS Lazio",
-      "away": "Atalanta BC",
-      "date": "2026-12-06T14:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
       "home": "Juventus FC",
       "away": "Udinese Calcio",
       "date": "2026-12-06T17:00:00Z",
@@ -1070,13 +1035,6 @@
       "home": "AC Milan",
       "away": "ACF Fiorentina",
       "date": "2027-01-05T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Ligue 1",
-      "home": "ES Troyes AC",
-      "away": "Olympique Lyonnais",
-      "date": "2026-12-06T14:00:00Z",
       "status": "TIMED"
     },
     {
