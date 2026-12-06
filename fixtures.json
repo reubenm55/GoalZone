@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T23:33:33.378412+00:00",
+  "updated": "2026-12-06T04:36:36.147988+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -373,6 +373,41 @@
       "status": "TIMED"
     },
     {
+      "league": "Premier League",
+      "home": "Arsenal FC",
+      "away": "Brentford FC",
+      "date": "2027-01-05T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Brighton & Hove Albion FC",
+      "away": "AFC Bournemouth",
+      "date": "2027-01-05T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Nottingham Forest FC",
+      "away": "Hull City AFC",
+      "date": "2027-01-05T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Everton FC",
+      "away": "Aston Villa FC",
+      "date": "2027-01-05T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Sunderland AFC",
+      "away": "Liverpool FC",
+      "date": "2027-01-05T20:15:00Z",
+      "status": "TIMED"
+    },
+    {
       "league": "La Liga",
       "home": "CA Osasuna",
       "away": "Elche CF",
@@ -622,48 +657,6 @@
       "home": "Real Betis Balompi\u00e9",
       "away": "Deportivo Alav\u00e9s",
       "date": "2027-01-04T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
-      "home": "1. FC Union Berlin",
-      "away": "Hamburger SV",
-      "date": "2026-12-05T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Bayer 04 Leverkusen",
-      "away": "Borussia M\u00f6nchengladbach",
-      "date": "2026-12-05T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "1. FSV Mainz 05",
-      "date": "2026-12-05T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
-      "home": "SC Freiburg",
-      "away": "TSG 1899 Hoffenheim",
-      "date": "2026-12-05T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
-      "home": "FC Augsburg",
-      "away": "1. FC K\u00f6ln",
-      "date": "2026-12-05T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Eintracht Frankfurt",
-      "away": "SV Werder Bremen",
-      "date": "2026-12-05T17:30:00Z",
       "status": "TIMED"
     },
     {
@@ -1056,6 +1049,27 @@
       "home": "Bologna FC 1909",
       "away": "Juventus FC",
       "date": "2027-01-03T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "Genoa CFC",
+      "away": "AC Monza",
+      "date": "2027-01-05T17:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "Venezia FC",
+      "away": "AS Roma",
+      "date": "2027-01-05T17:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "AC Milan",
+      "away": "ACF Fiorentina",
+      "date": "2027-01-05T19:45:00Z",
       "status": "TIMED"
     },
     {
