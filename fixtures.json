@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:55:05.282472+00:00",
+  "updated": "2026-12-07T17:44:13.462860+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -762,13 +762,6 @@
       "home": "FC Schalke 04",
       "away": "Borussia M\u00f6nchengladbach",
       "date": "2026-12-20T18:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "Venezia FC",
-      "away": "US Sassuolo Calcio",
-      "date": "2026-12-07T17:30:00Z",
       "status": "TIMED"
     },
     {
