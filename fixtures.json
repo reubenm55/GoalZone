@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:42:07.039601+00:00",
+  "updated": "2026-12-07T04:55:05.282472+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -384,6 +384,34 @@
       "home": "Sunderland AFC",
       "away": "Liverpool FC",
       "date": "2027-01-05T20:15:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Fulham FC",
+      "away": "Tottenham Hotspur FC",
+      "date": "2027-01-06T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Crystal Palace FC",
+      "away": "Chelsea FC",
+      "date": "2027-01-06T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Ipswich Town FC",
+      "away": "Coventry City FC",
+      "date": "2027-01-06T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Leeds United FC",
+      "away": "Manchester City FC",
+      "date": "2027-01-06T20:15:00Z",
       "status": "TIMED"
     },
     {
@@ -979,6 +1007,41 @@
       "home": "AC Milan",
       "away": "ACF Fiorentina",
       "date": "2027-01-05T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "Juventus FC",
+      "away": "Torino FC",
+      "date": "2027-01-06T11:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "Frosinone Calcio",
+      "away": "Bologna FC 1909",
+      "date": "2027-01-06T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "US Lecce",
+      "away": "Parma Calcio 1913",
+      "date": "2027-01-06T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "Atalanta BC",
+      "away": "Como 1907",
+      "date": "2027-01-06T17:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "SS Lazio",
+      "away": "FC Internazionale Milano",
+      "date": "2027-01-06T19:45:00Z",
       "status": "TIMED"
     },
     {
