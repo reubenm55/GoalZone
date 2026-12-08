@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:44:13.462860+00:00",
+  "updated": "2026-12-08T05:51:19.156474+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -415,10 +415,10 @@
       "status": "TIMED"
     },
     {
-      "league": "La Liga",
-      "home": "Sevilla FC",
-      "away": "M\u00e1laga CF",
-      "date": "2026-12-07T20:00:00Z",
+      "league": "Premier League",
+      "home": "Manchester United FC",
+      "away": "Newcastle United FC",
+      "date": "2027-01-07T20:00:00Z",
       "status": "TIMED"
     },
     {
@@ -766,13 +766,6 @@
     },
     {
       "league": "Serie A",
-      "home": "ACF Fiorentina",
-      "away": "Cagliari Calcio",
-      "date": "2026-12-07T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
       "home": "Udinese Calcio",
       "away": "Frosinone Calcio",
       "date": "2026-12-11T19:45:00Z",
@@ -1035,6 +1028,20 @@
       "home": "SS Lazio",
       "away": "FC Internazionale Milano",
       "date": "2027-01-06T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "US Sassuolo Calcio",
+      "away": "Udinese Calcio",
+      "date": "2027-01-07T17:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "SSC Napoli",
+      "away": "Cagliari Calcio",
+      "date": "2027-01-07T19:45:00Z",
       "status": "TIMED"
     },
     {
