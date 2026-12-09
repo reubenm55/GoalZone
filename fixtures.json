@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:20:58.133480+00:00",
+  "updated": "2026-12-09T02:58:40.304632+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -765,6 +765,13 @@
       "status": "TIMED"
     },
     {
+      "league": "Bundesliga",
+      "home": "Borussia Dortmund",
+      "away": "1. FSV Mainz 05",
+      "date": "2027-01-08T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
       "league": "Serie A",
       "home": "Udinese Calcio",
       "away": "Frosinone Calcio",
@@ -1168,69 +1175,6 @@
       "home": "Racing Club de Lens",
       "away": "Paris Saint-Germain FC",
       "date": "2027-01-03T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "Villarreal CF",
-      "away": "Sabah FK",
-      "date": "2026-12-08T17:45:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "Viking FK",
-      "away": "Feyenoord Rotterdam",
-      "date": "2026-12-08T17:45:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "FC Barcelona",
-      "away": "Manchester City FC",
-      "date": "2026-12-08T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "Aston Villa FC",
-      "away": "Paris Saint-Germain FC",
-      "date": "2026-12-08T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "FC Bayern M\u00fcnchen",
-      "away": "SK Slavia Praha",
-      "date": "2026-12-08T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "SSC Napoli",
-      "away": "Club Brugge KV",
-      "date": "2026-12-08T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "AS Roma",
-      "away": "Sporting Clube de Portugal",
-      "date": "2026-12-08T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "Manchester United FC",
-      "away": "RB Leipzig",
-      "date": "2026-12-08T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "PAE AEK",
-      "away": "Galatasaray SK",
-      "date": "2026-12-08T20:00:00Z",
       "status": "TIMED"
     },
     {
