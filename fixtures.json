@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T02:58:40.304632+00:00",
+  "updated": "2026-12-09T19:33:33.971755+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -419,13 +419,6 @@
       "home": "Manchester United FC",
       "away": "Newcastle United FC",
       "date": "2027-01-07T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "La Liga",
-      "home": "Rayo Vallecano de Madrid",
-      "away": "Athletic Club",
-      "date": "2026-12-09T19:00:00Z",
       "status": "TIMED"
     },
     {
@@ -1175,20 +1168,6 @@
       "home": "Racing Club de Lens",
       "away": "Paris Saint-Germain FC",
       "date": "2027-01-03T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "Real Betis Balompi\u00e9",
-      "away": "Como 1907",
-      "date": "2026-12-09T17:45:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "\u0160K Slovan Bratislava",
-      "away": "FK Shakhtar Donetsk",
-      "date": "2026-12-09T17:45:00Z",
       "status": "TIMED"
     },
     {
