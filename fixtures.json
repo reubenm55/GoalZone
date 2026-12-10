@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:33:33.971755+00:00",
+  "updated": "2026-12-10T11:50:41.445337+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -632,6 +632,76 @@
       "status": "TIMED"
     },
     {
+      "league": "La Liga",
+      "home": "Athletic Club",
+      "away": "Villarreal CF",
+      "date": "2027-01-10T00:00:00Z",
+      "status": "SCHEDULED"
+    },
+    {
+      "league": "La Liga",
+      "home": "Elche CF",
+      "away": "Getafe CF",
+      "date": "2027-01-10T00:00:00Z",
+      "status": "SCHEDULED"
+    },
+    {
+      "league": "La Liga",
+      "home": "Real Madrid CF",
+      "away": "Levante UD",
+      "date": "2027-01-10T00:00:00Z",
+      "status": "SCHEDULED"
+    },
+    {
+      "league": "La Liga",
+      "home": "CA Osasuna",
+      "away": "FC Barcelona",
+      "date": "2027-01-10T00:00:00Z",
+      "status": "SCHEDULED"
+    },
+    {
+      "league": "La Liga",
+      "home": "RC Deportivo La Coru\u00f1a",
+      "away": "Rayo Vallecano de Madrid",
+      "date": "2027-01-10T00:00:00Z",
+      "status": "SCHEDULED"
+    },
+    {
+      "league": "La Liga",
+      "home": "Club Atl\u00e9tico de Madrid",
+      "away": "Real Racing Club de Santander",
+      "date": "2027-01-10T00:00:00Z",
+      "status": "SCHEDULED"
+    },
+    {
+      "league": "La Liga",
+      "home": "Deportivo Alav\u00e9s",
+      "away": "Real Sociedad de F\u00fatbol",
+      "date": "2027-01-10T00:00:00Z",
+      "status": "SCHEDULED"
+    },
+    {
+      "league": "La Liga",
+      "home": "Sevilla FC",
+      "away": "RC Celta de Vigo",
+      "date": "2027-01-10T00:00:00Z",
+      "status": "SCHEDULED"
+    },
+    {
+      "league": "La Liga",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "Real Betis Balompi\u00e9",
+      "date": "2027-01-10T00:00:00Z",
+      "status": "SCHEDULED"
+    },
+    {
+      "league": "La Liga",
+      "home": "Valencia CF",
+      "away": "M\u00e1laga CF",
+      "date": "2027-01-10T00:00:00Z",
+      "status": "SCHEDULED"
+    },
+    {
       "league": "Bundesliga",
       "home": "Hamburger SV",
       "away": "FC Schalke 04",
@@ -762,6 +832,48 @@
       "home": "Borussia Dortmund",
       "away": "1. FSV Mainz 05",
       "date": "2027-01-08T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Bundesliga",
+      "home": "VfB Stuttgart",
+      "away": "FC Augsburg",
+      "date": "2027-01-09T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Bundesliga",
+      "home": "1. FC K\u00f6ln",
+      "away": "SC Freiburg",
+      "date": "2027-01-09T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Eintracht Frankfurt",
+      "away": "FC Schalke 04",
+      "date": "2027-01-09T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Bundesliga",
+      "home": "TSG 1899 Hoffenheim",
+      "away": "SV 07 Elversberg",
+      "date": "2027-01-09T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Bundesliga",
+      "home": "SC Paderborn 07",
+      "away": "RB Leipzig",
+      "date": "2027-01-09T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Borussia M\u00f6nchengladbach",
+      "away": "FC Bayern M\u00fcnchen",
+      "date": "2027-01-09T17:30:00Z",
       "status": "TIMED"
     },
     {
@@ -1045,6 +1157,27 @@
       "status": "TIMED"
     },
     {
+      "league": "Serie A",
+      "home": "AC Monza",
+      "away": "Frosinone Calcio",
+      "date": "2027-01-09T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "AS Roma",
+      "away": "AC Milan",
+      "date": "2027-01-09T17:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "Bologna FC 1909",
+      "away": "Genoa CFC",
+      "date": "2027-01-09T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
       "league": "Ligue 1",
       "home": "AJ Auxerre",
       "away": "Toulouse FC",
@@ -1168,55 +1301,6 @@
       "home": "Racing Club de Lens",
       "away": "Paris Saint-Germain FC",
       "date": "2027-01-03T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "Arsenal FC",
-      "away": "Real Madrid CF",
-      "date": "2026-12-09T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "Borussia Dortmund",
-      "away": "FC Internazionale Milano",
-      "date": "2026-12-09T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "PSV",
-      "away": "Club Atl\u00e9tico de Madrid",
-      "date": "2026-12-09T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "Liverpool FC",
-      "away": "FC Porto",
-      "date": "2026-12-09T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "Racing Club de Lens",
-      "away": "FK Bod\u00f8/Glimt",
-      "date": "2026-12-09T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "LASK Linz",
-      "away": "Fenerbah\u00e7e SK",
-      "date": "2026-12-09T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Champions League",
-      "home": "VfB Stuttgart",
-      "away": "Lille OSC",
-      "date": "2026-12-09T20:00:00Z",
       "status": "TIMED"
     }
   ],
