@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T04:55:05.125081+00:00",
+  "updated": "2026-12-11T22:34:34.432192+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -423,13 +423,6 @@
     },
     {
       "league": "La Liga",
-      "home": "Elche CF",
-      "away": "Sevilla FC",
-      "date": "2026-12-11T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "La Liga",
       "home": "Levante UD",
       "away": "Deportivo Alav\u00e9s",
       "date": "2026-12-12T13:00:00Z",
@@ -703,13 +696,6 @@
     },
     {
       "league": "Bundesliga",
-      "home": "Hamburger SV",
-      "away": "FC Schalke 04",
-      "date": "2026-12-11T19:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
       "home": "SC Paderborn 07",
       "away": "SV 07 Elversberg",
       "date": "2026-12-12T14:30:00Z",
@@ -888,13 +874,6 @@
       "home": "Hamburger SV",
       "away": "Bayer 04 Leverkusen",
       "date": "2027-01-10T16:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "Udinese Calcio",
-      "away": "Frosinone Calcio",
-      "date": "2026-12-11T19:45:00Z",
       "status": "TIMED"
     },
     {
@@ -1224,13 +1203,6 @@
       "home": "FC Internazionale Milano",
       "away": "Juventus FC",
       "date": "2027-01-10T19:45:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Ligue 1",
-      "home": "AJ Auxerre",
-      "away": "Toulouse FC",
-      "date": "2026-12-11T19:45:00Z",
       "status": "TIMED"
     },
     {
