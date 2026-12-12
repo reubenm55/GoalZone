@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:34:34.432192+00:00",
+  "updated": "2026-12-12T12:44:52.622442+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -1203,6 +1203,20 @@
       "home": "FC Internazionale Milano",
       "away": "Juventus FC",
       "date": "2027-01-10T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "Cagliari Calcio",
+      "away": "US Sassuolo Calcio",
+      "date": "2027-01-11T17:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "Udinese Calcio",
+      "away": "SSC Napoli",
+      "date": "2027-01-11T19:45:00Z",
       "status": "TIMED"
     },
     {
