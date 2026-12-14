@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-14T02:48:04.678500+00:00",
+  "updated": "2026-12-14T23:44:00.687464+00:00",
   "matches": [
-    {
-      "league": "Premier League",
-      "home": "Hull City AFC",
-      "away": "Tottenham Hotspur FC",
-      "date": "2026-12-14T20:00:00Z",
-      "status": "TIMED"
-    },
     {
       "league": "Premier League",
       "home": "Brentford FC",
@@ -356,13 +349,6 @@
       "home": "Manchester United FC",
       "away": "Newcastle United FC",
       "date": "2027-01-07T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "La Liga",
-      "home": "RCD Espanyol de Barcelona",
-      "away": "RC Celta de Vigo",
-      "date": "2026-12-14T20:00:00Z",
       "status": "TIMED"
     },
     {
