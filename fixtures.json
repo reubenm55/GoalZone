@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T23:44:00.687464+00:00",
+  "updated": "2026-12-15T17:20:50.414830+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -744,17 +744,10 @@
       "status": "TIMED"
     },
     {
-      "league": "Serie A",
-      "home": "Atalanta BC",
-      "away": "Genoa CFC",
-      "date": "2026-12-14T17:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "Juventus FC",
-      "away": "AC Monza",
-      "date": "2026-12-14T19:45:00Z",
+      "league": "Bundesliga",
+      "home": "FC Schalke 04",
+      "away": "SV Werder Bremen",
+      "date": "2027-01-14T19:30:00Z",
       "status": "TIMED"
     },
     {
