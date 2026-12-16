@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:20:50.414830+00:00",
+  "updated": "2026-12-16T08:12:51.427861+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -751,6 +751,13 @@
       "status": "TIMED"
     },
     {
+      "league": "Bundesliga",
+      "home": "VfB Stuttgart",
+      "away": "1. FSV Mainz 05",
+      "date": "2027-01-15T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
       "league": "Serie A",
       "home": "Frosinone Calcio",
       "away": "SS Lazio",
@@ -1091,6 +1098,13 @@
       "home": "Racing Club de Lens",
       "away": "Paris Saint-Germain FC",
       "date": "2027-01-03T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Ligue 1",
+      "home": "Olympique de Marseille",
+      "away": "Lille OSC",
+      "date": "2027-01-15T19:45:00Z",
       "status": "TIMED"
     }
   ],
