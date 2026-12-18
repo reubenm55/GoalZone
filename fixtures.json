@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:00:12.744602+00:00",
+  "updated": "2026-12-18T21:23:00.665144+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -944,20 +944,6 @@
       "home": "Bayer 04 Leverkusen",
       "away": "FC Schalke 04",
       "date": "2027-01-17T16:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "Frosinone Calcio",
-      "away": "SS Lazio",
-      "date": "2026-12-18T17:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "US Lecce",
-      "away": "FC Internazionale Milano",
-      "date": "2026-12-18T19:45:00Z",
       "status": "TIMED"
     },
     {
