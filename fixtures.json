@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:35:19.761423+00:00",
+  "updated": "2026-12-18T02:57:34.949410+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -398,6 +398,20 @@
       "home": "Aston Villa FC",
       "away": "Manchester United FC",
       "date": "2027-01-16T17:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "AFC Bournemouth",
+      "away": "Ipswich Town FC",
+      "date": "2027-01-17T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Tottenham Hotspur FC",
+      "away": "Leeds United FC",
+      "date": "2027-01-17T16:30:00Z",
       "status": "TIMED"
     },
     {
@@ -919,6 +933,20 @@
       "status": "TIMED"
     },
     {
+      "league": "Bundesliga",
+      "home": "SV Werder Bremen",
+      "away": "SV 07 Elversberg",
+      "date": "2027-01-17T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Bayer 04 Leverkusen",
+      "away": "FC Schalke 04",
+      "date": "2027-01-17T16:30:00Z",
+      "status": "TIMED"
+    },
+    {
       "league": "Serie A",
       "home": "Frosinone Calcio",
       "away": "SS Lazio",
@@ -1234,6 +1262,34 @@
       "status": "TIMED"
     },
     {
+      "league": "Serie A",
+      "home": "US Lecce",
+      "away": "Udinese Calcio",
+      "date": "2027-01-17T11:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "US Sassuolo Calcio",
+      "away": "AC Monza",
+      "date": "2027-01-17T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "AC Milan",
+      "away": "Torino FC",
+      "date": "2027-01-17T17:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "Juventus FC",
+      "away": "Genoa CFC",
+      "date": "2027-01-17T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
       "league": "Ligue 1",
       "home": "Stade Brestois 29",
       "away": "Olympique de Marseille",
@@ -1336,6 +1392,27 @@
       "home": "RC Strasbourg Alsace",
       "away": "Le Mans FC",
       "date": "2027-01-16T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Ligue 1",
+      "home": "Paris FC",
+      "away": "Toulouse FC",
+      "date": "2027-01-17T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Ligue 1",
+      "home": "AS Monaco FC",
+      "away": "Stade Brestois 29",
+      "date": "2027-01-17T16:15:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Ligue 1",
+      "home": "Olympique Lyonnais",
+      "away": "FC Lorient",
+      "date": "2027-01-17T19:45:00Z",
       "status": "TIMED"
     }
   ],
