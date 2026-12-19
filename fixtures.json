@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-19T16:10:35.444699+00:00",
+  "updated": "2026-12-19T20:39:44.866216+00:00",
   "matches": [
-    {
-      "league": "Premier League",
-      "home": "Liverpool FC",
-      "away": "Tottenham Hotspur FC",
-      "date": "2026-12-19T17:30:00Z",
-      "status": "TIMED"
-    },
     {
       "league": "Premier League",
       "home": "Brighton & Hove Albion FC",
@@ -395,34 +388,6 @@
     },
     {
       "league": "La Liga",
-      "home": "Sevilla FC",
-      "away": "Real Racing Club de Santander",
-      "date": "2026-12-19T13:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "La Liga",
-      "home": "Valencia CF",
-      "away": "RCD Espanyol de Barcelona",
-      "date": "2026-12-19T15:15:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "La Liga",
-      "home": "CA Osasuna",
-      "away": "Villarreal CF",
-      "date": "2026-12-19T17:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "La Liga",
-      "home": "FC Barcelona",
-      "away": "Real Sociedad de F\u00fatbol",
-      "date": "2026-12-19T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "La Liga",
       "home": "Rayo Vallecano de Madrid",
       "away": "M\u00e1laga CF",
       "date": "2026-12-20T13:00:00Z",
@@ -675,6 +640,34 @@
     },
     {
       "league": "Bundesliga",
+      "home": "SV 07 Elversberg",
+      "away": "Hamburger SV",
+      "date": "2026-12-19T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Bayer 04 Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "date": "2026-12-19T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Bundesliga",
+      "home": "1. FSV Mainz 05",
+      "away": "1. FC K\u00f6ln",
+      "date": "2026-12-19T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Bundesliga",
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07",
+      "date": "2026-12-19T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Bundesliga",
       "home": "RB Leipzig",
       "away": "Borussia Dortmund",
       "date": "2026-12-19T17:30:00Z",
@@ -888,27 +881,6 @@
       "home": "Bayer 04 Leverkusen",
       "away": "FC Schalke 04",
       "date": "2027-01-17T16:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "US Sassuolo Calcio",
-      "away": "Parma Calcio 1913",
-      "date": "2026-12-19T14:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "AC Milan",
-      "away": "Como 1907",
-      "date": "2026-12-19T17:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "AS Roma",
-      "away": "Juventus FC",
-      "date": "2026-12-19T19:45:00Z",
       "status": "TIMED"
     },
     {
