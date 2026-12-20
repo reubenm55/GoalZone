@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-20T16:27:08.492258+00:00",
+  "updated": "2026-12-20T20:50:57.862551+00:00",
   "matches": [
-    {
-      "league": "Premier League",
-      "home": "Arsenal FC",
-      "away": "Manchester United FC",
-      "date": "2026-12-20T16:30:00Z",
-      "status": "TIMED"
-    },
     {
       "league": "Premier League",
       "home": "Chelsea FC",
@@ -367,27 +360,6 @@
     },
     {
       "league": "La Liga",
-      "home": "Getafe CF",
-      "away": "Levante UD",
-      "date": "2026-12-20T17:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "La Liga",
-      "home": "Deportivo Alav\u00e9s",
-      "away": "Elche CF",
-      "date": "2026-12-20T17:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "La Liga",
-      "home": "RC Deportivo La Coru\u00f1a",
-      "away": "Real Madrid CF",
-      "date": "2026-12-20T20:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "La Liga",
       "home": "Athletic Club",
       "away": "Real Betis Balompi\u00e9",
       "date": "2026-12-21T20:00:00Z",
@@ -605,20 +577,6 @@
     },
     {
       "league": "Bundesliga",
-      "home": "1. FC Union Berlin",
-      "away": "TSG 1899 Hoffenheim",
-      "date": "2026-12-20T16:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
-      "home": "FC Schalke 04",
-      "away": "Borussia M\u00f6nchengladbach",
-      "date": "2026-12-20T18:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
       "home": "Borussia Dortmund",
       "away": "1. FSV Mainz 05",
       "date": "2027-01-08T19:30:00Z",
@@ -804,20 +762,6 @@
       "home": "Bayer 04 Leverkusen",
       "away": "FC Schalke 04",
       "date": "2027-01-17T16:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "Genoa CFC",
-      "away": "Udinese Calcio",
-      "date": "2026-12-20T17:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "Atalanta BC",
-      "away": "SSC Napoli",
-      "date": "2026-12-20T19:45:00Z",
       "status": "TIMED"
     },
     {
