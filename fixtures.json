@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T20:39:44.866216+00:00",
+  "updated": "2026-12-20T02:39:00.909844+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -637,41 +637,6 @@
       "away": "Real Sociedad de F\u00fatbol",
       "date": "2027-01-17T00:00:00Z",
       "status": "SCHEDULED"
-    },
-    {
-      "league": "Bundesliga",
-      "home": "SV 07 Elversberg",
-      "away": "Hamburger SV",
-      "date": "2026-12-19T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
-      "home": "Bayer 04 Leverkusen",
-      "away": "Eintracht Frankfurt",
-      "date": "2026-12-19T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
-      "home": "1. FSV Mainz 05",
-      "away": "1. FC K\u00f6ln",
-      "date": "2026-12-19T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
-      "home": "FC Augsburg",
-      "away": "SC Paderborn 07",
-      "date": "2026-12-19T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
-      "home": "RB Leipzig",
-      "away": "Borussia Dortmund",
-      "date": "2026-12-19T17:30:00Z",
-      "status": "TIMED"
     },
     {
       "league": "Bundesliga",
@@ -1322,6 +1287,69 @@
       "home": "Olympique Lyonnais",
       "away": "FC Lorient",
       "date": "2027-01-17T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "FK Bod\u00f8/Glimt",
+      "away": "Club Atl\u00e9tico de Madrid",
+      "date": "2027-01-19T17:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "Galatasaray SK",
+      "away": "Feyenoord Rotterdam",
+      "date": "2027-01-19T17:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "Real Madrid CF",
+      "away": "LASK Linz",
+      "date": "2027-01-19T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "FC Internazionale Milano",
+      "away": "Liverpool FC",
+      "date": "2027-01-19T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "VfB Stuttgart",
+      "away": "Club Brugge KV",
+      "date": "2027-01-19T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "Aston Villa FC",
+      "away": "Borussia Dortmund",
+      "date": "2027-01-19T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "PAE AEK",
+      "away": "AS Roma",
+      "date": "2027-01-19T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "FC Porto",
+      "away": "SK Slavia Praha",
+      "date": "2027-01-19T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "Lille OSC",
+      "away": "\u0160K Slovan Bratislava",
+      "date": "2027-01-19T20:00:00Z",
       "status": "TIMED"
     }
   ],
