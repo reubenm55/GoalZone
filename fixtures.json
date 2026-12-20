@@ -1,27 +1,6 @@
 {
-  "updated": "2026-12-20T11:18:36.735212+00:00",
+  "updated": "2026-12-20T16:27:08.492258+00:00",
   "matches": [
-    {
-      "league": "Premier League",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Ipswich Town FC",
-      "date": "2026-12-20T14:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Premier League",
-      "home": "Nottingham Forest FC",
-      "away": "Everton FC",
-      "date": "2026-12-20T14:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Premier League",
-      "home": "Sunderland AFC",
-      "away": "Crystal Palace FC",
-      "date": "2026-12-20T14:00:00Z",
-      "status": "TIMED"
-    },
     {
       "league": "Premier League",
       "home": "Arsenal FC",
@@ -388,20 +367,6 @@
     },
     {
       "league": "La Liga",
-      "home": "Rayo Vallecano de Madrid",
-      "away": "M\u00e1laga CF",
-      "date": "2026-12-20T13:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "La Liga",
-      "home": "RC Celta de Vigo",
-      "away": "Club Atl\u00e9tico de Madrid",
-      "date": "2026-12-20T15:15:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "La Liga",
       "home": "Getafe CF",
       "away": "Levante UD",
       "date": "2026-12-20T17:30:00Z",
@@ -640,13 +605,6 @@
     },
     {
       "league": "Bundesliga",
-      "home": "SC Freiburg",
-      "away": "VfB Stuttgart",
-      "date": "2026-12-20T14:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Bundesliga",
       "home": "1. FC Union Berlin",
       "away": "TSG 1899 Hoffenheim",
       "date": "2026-12-20T16:30:00Z",
@@ -846,27 +804,6 @@
       "home": "Bayer 04 Leverkusen",
       "away": "FC Schalke 04",
       "date": "2027-01-17T16:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "ACF Fiorentina",
-      "away": "Bologna FC 1909",
-      "date": "2026-12-20T11:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "Torino FC",
-      "away": "Cagliari Calcio",
-      "date": "2026-12-20T14:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "Venezia FC",
-      "away": "AC Monza",
-      "date": "2026-12-20T14:00:00Z",
       "status": "TIMED"
     },
     {
