@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:50:57.862551+00:00",
+  "updated": "2026-12-21T02:55:22.445185+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -1231,6 +1231,69 @@
       "home": "Lille OSC",
       "away": "\u0160K Slovan Bratislava",
       "date": "2027-01-19T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "Fenerbah\u00e7e SK",
+      "away": "Villarreal CF",
+      "date": "2027-01-20T17:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "Sabah FK",
+      "away": "SSC Napoli",
+      "date": "2027-01-20T17:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "Racing Club de Lens",
+      "away": "Manchester City FC",
+      "date": "2027-01-20T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "Sporting Clube de Portugal",
+      "away": "FC Barcelona",
+      "date": "2027-01-20T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "Como 1907",
+      "away": "Paris Saint-Germain FC",
+      "date": "2027-01-20T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "Real Betis Balompi\u00e9",
+      "away": "Arsenal FC",
+      "date": "2027-01-20T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "Manchester United FC",
+      "away": "FC Bayern M\u00fcnchen",
+      "date": "2027-01-20T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "Viking FK",
+      "away": "PSV",
+      "date": "2027-01-20T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Champions League",
+      "home": "RB Leipzig",
+      "away": "FK Shakhtar Donetsk",
+      "date": "2027-01-20T20:00:00Z",
       "status": "TIMED"
     }
   ],
