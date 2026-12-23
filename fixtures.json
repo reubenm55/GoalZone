@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:35:16.713722+00:00",
+  "updated": "2026-12-23T03:51:36.842885+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -751,6 +751,13 @@
       "status": "TIMED"
     },
     {
+      "league": "Bundesliga",
+      "home": "SV Werder Bremen",
+      "away": "SC Freiburg",
+      "date": "2027-01-22T19:30:00Z",
+      "status": "TIMED"
+    },
+    {
       "league": "Serie A",
       "home": "Cagliari Calcio",
       "away": "Genoa CFC",
@@ -1031,6 +1038,13 @@
       "status": "TIMED"
     },
     {
+      "league": "Serie A",
+      "home": "Bologna FC 1909",
+      "away": "Atalanta BC",
+      "date": "2027-01-22T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
       "league": "Ligue 1",
       "home": "Stade Brestois 29",
       "away": "Olympique de Marseille",
@@ -1154,6 +1168,13 @@
       "home": "Olympique Lyonnais",
       "away": "FC Lorient",
       "date": "2027-01-17T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Ligue 1",
+      "home": "ES Troyes AC",
+      "away": "AS Monaco FC",
+      "date": "2027-01-22T19:45:00Z",
       "status": "TIMED"
     },
     {
