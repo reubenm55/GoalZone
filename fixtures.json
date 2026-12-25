@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:17:42.652851+00:00",
+  "updated": "2026-12-25T03:40:41.190448+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -377,6 +377,41 @@
       "home": "Brighton & Hove Albion FC",
       "away": "Manchester City FC",
       "date": "2027-01-23T20:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Everton FC",
+      "away": "Brentford FC",
+      "date": "2027-01-24T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Sunderland AFC",
+      "away": "Coventry City FC",
+      "date": "2027-01-24T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Nottingham Forest FC",
+      "away": "AFC Bournemouth",
+      "date": "2027-01-24T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Crystal Palace FC",
+      "away": "Tottenham Hotspur FC",
+      "date": "2027-01-24T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Manchester United FC",
+      "away": "Liverpool FC",
+      "date": "2027-01-24T16:30:00Z",
       "status": "TIMED"
     },
     {
@@ -891,6 +926,27 @@
       "status": "TIMED"
     },
     {
+      "league": "Bundesliga",
+      "home": "Eintracht Frankfurt",
+      "away": "1. FC Union Berlin",
+      "date": "2027-01-24T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Bayer 04 Leverkusen",
+      "away": "SV 07 Elversberg",
+      "date": "2027-01-24T16:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Bundesliga",
+      "home": "TSG 1899 Hoffenheim",
+      "away": "1. FC K\u00f6ln",
+      "date": "2027-01-24T18:30:00Z",
+      "status": "TIMED"
+    },
+    {
       "league": "Serie A",
       "home": "Cagliari Calcio",
       "away": "Genoa CFC",
@@ -1206,6 +1262,34 @@
       "status": "TIMED"
     },
     {
+      "league": "Serie A",
+      "home": "Genoa CFC",
+      "away": "Parma Calcio 1913",
+      "date": "2027-01-24T11:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "Como 1907",
+      "away": "SSC Napoli",
+      "date": "2027-01-24T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "Frosinone Calcio",
+      "away": "AC Milan",
+      "date": "2027-01-24T17:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "Juventus FC",
+      "away": "Cagliari Calcio",
+      "date": "2027-01-24T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
       "league": "Ligue 1",
       "home": "Stade Brestois 29",
       "away": "Olympique de Marseille",
@@ -1371,6 +1455,27 @@
       "home": "Toulouse FC",
       "away": "OGC Nice",
       "date": "2027-01-23T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Ligue 1",
+      "home": "Le Havre AC",
+      "away": "Stade Rennais FC 1901",
+      "date": "2027-01-24T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Ligue 1",
+      "home": "FC Lorient",
+      "away": "Olympique de Marseille",
+      "date": "2027-01-24T16:15:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Ligue 1",
+      "home": "RC Strasbourg Alsace",
+      "away": "Olympique Lyonnais",
+      "date": "2027-01-24T19:45:00Z",
       "status": "TIMED"
     },
     {
