@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:15:45.969702+00:00",
+  "updated": "2026-12-26T03:38:29.891091+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -412,6 +412,13 @@
       "home": "Manchester United FC",
       "away": "Liverpool FC",
       "date": "2027-01-24T16:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Leeds United FC",
+      "away": "Chelsea FC",
+      "date": "2027-01-25T20:00:00Z",
       "status": "TIMED"
     },
     {
@@ -1287,6 +1294,13 @@
       "home": "Juventus FC",
       "away": "Cagliari Calcio",
       "date": "2027-01-24T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Serie A",
+      "home": "AC Monza",
+      "away": "SS Lazio",
+      "date": "2027-01-25T19:45:00Z",
       "status": "TIMED"
     },
     {
