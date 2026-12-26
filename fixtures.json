@@ -1,55 +1,6 @@
 {
-  "updated": "2026-12-26T12:01:58.301228+00:00",
+  "updated": "2026-12-26T21:10:09.235384+00:00",
   "matches": [
-    {
-      "league": "Premier League",
-      "home": "Aston Villa FC",
-      "away": "Leeds United FC",
-      "date": "2026-12-26T12:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Premier League",
-      "home": "Everton FC",
-      "away": "Sunderland AFC",
-      "date": "2026-12-26T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Premier League",
-      "home": "Fulham FC",
-      "away": "Brighton & Hove Albion FC",
-      "date": "2026-12-26T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Premier League",
-      "home": "Tottenham Hotspur FC",
-      "away": "AFC Bournemouth",
-      "date": "2026-12-26T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Premier League",
-      "home": "Ipswich Town FC",
-      "away": "Brentford FC",
-      "date": "2026-12-26T15:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Premier League",
-      "home": "Hull City AFC",
-      "away": "Liverpool FC",
-      "date": "2026-12-26T17:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Premier League",
-      "home": "Newcastle United FC",
-      "away": "Manchester City FC",
-      "date": "2026-12-26T20:00:00Z",
-      "status": "TIMED"
-    },
     {
       "league": "Premier League",
       "home": "Coventry City FC",
