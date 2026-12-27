@@ -1,27 +1,6 @@
 {
-  "updated": "2026-12-27T12:15:42.707865+00:00",
+  "updated": "2026-12-27T21:39:00.176973+00:00",
   "matches": [
-    {
-      "league": "Premier League",
-      "home": "Coventry City FC",
-      "away": "Chelsea FC",
-      "date": "2026-12-27T14:00:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Premier League",
-      "home": "Manchester United FC",
-      "away": "Nottingham Forest FC",
-      "date": "2026-12-27T16:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Premier League",
-      "home": "Crystal Palace FC",
-      "away": "Arsenal FC",
-      "date": "2026-12-27T19:00:00Z",
-      "status": "TIMED"
-    },
     {
       "league": "Premier League",
       "home": "Hull City AFC",
