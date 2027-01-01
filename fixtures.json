@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T22:54:56.312014+00:00",
+  "updated": "2027-01-01T04:22:51.891903+00:00",
   "matches": [
     {
       "league": "Premier League",
@@ -307,6 +307,41 @@
       "home": "Chelsea FC",
       "away": "Nottingham Forest FC",
       "date": "2027-01-30T17:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Tottenham Hotspur FC",
+      "away": "Sunderland AFC",
+      "date": "2027-01-31T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Hull City AFC",
+      "away": "Crystal Palace FC",
+      "date": "2027-01-31T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Coventry City FC",
+      "away": "Leeds United FC",
+      "date": "2027-01-31T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "AFC Bournemouth",
+      "away": "Fulham FC",
+      "date": "2027-01-31T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Manchester City FC",
+      "away": "Arsenal FC",
+      "date": "2027-01-31T16:30:00Z",
       "status": "TIMED"
     },
     {
@@ -951,6 +986,27 @@
       "home": "FC Bayern M\u00fcnchen",
       "away": "FC Schalke 04",
       "date": "2027-01-30T17:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Bundesliga",
+      "home": "1. FC Union Berlin",
+      "away": "Bayer 04 Leverkusen",
+      "date": "2027-01-31T14:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Bundesliga",
+      "home": "Borussia Dortmund",
+      "away": "TSG 1899 Hoffenheim",
+      "date": "2027-01-31T16:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Bundesliga",
+      "home": "1. FC K\u00f6ln",
+      "away": "VfB Stuttgart",
+      "date": "2027-01-31T18:30:00Z",
       "status": "TIMED"
     },
     {
@@ -1602,6 +1658,27 @@
       "home": "Toulouse FC",
       "away": "Racing Club de Lens",
       "date": "2027-01-30T19:45:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Ligue 1",
+      "home": "Stade Rennais FC 1901",
+      "away": "FC Lorient",
+      "date": "2027-01-31T14:00:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Ligue 1",
+      "home": "Olympique de Marseille",
+      "away": "ES Troyes AC",
+      "date": "2027-01-31T16:15:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Ligue 1",
+      "home": "Olympique Lyonnais",
+      "away": "Lille OSC",
+      "date": "2027-01-31T19:45:00Z",
       "status": "TIMED"
     },
     {
