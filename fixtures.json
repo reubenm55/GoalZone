@@ -1,13 +1,6 @@
 {
-  "updated": "2027-01-02T03:53:38.295028+00:00",
+  "updated": "2027-01-02T12:44:28.039184+00:00",
   "matches": [
-    {
-      "league": "Premier League",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Manchester United FC",
-      "date": "2027-01-02T12:30:00Z",
-      "status": "TIMED"
-    },
     {
       "league": "Premier League",
       "home": "Brentford FC",
@@ -1007,13 +1000,6 @@
       "home": "1. FC K\u00f6ln",
       "away": "VfB Stuttgart",
       "date": "2027-01-31T18:30:00Z",
-      "status": "TIMED"
-    },
-    {
-      "league": "Serie A",
-      "home": "Cagliari Calcio",
-      "away": "Genoa CFC",
-      "date": "2027-01-02T11:30:00Z",
       "status": "TIMED"
     },
     {
