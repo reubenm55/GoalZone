@@ -1,13 +1,6 @@
 {
-  "updated": "2027-01-01T22:58:12.465017+00:00",
+  "updated": "2027-01-02T03:53:38.295028+00:00",
   "matches": [
-    {
-      "league": "Premier League",
-      "home": "Leeds United FC",
-      "away": "Everton FC",
-      "date": "2027-01-01T20:00:00Z",
-      "status": "TIMED"
-    },
     {
       "league": "Premier League",
       "home": "Brighton & Hove Albion FC",
@@ -342,6 +335,13 @@
       "home": "Manchester City FC",
       "away": "Arsenal FC",
       "date": "2027-01-31T16:30:00Z",
+      "status": "TIMED"
+    },
+    {
+      "league": "Premier League",
+      "home": "Brentford FC",
+      "away": "Manchester United FC",
+      "date": "2027-02-01T20:00:00Z",
       "status": "TIMED"
     },
     {
